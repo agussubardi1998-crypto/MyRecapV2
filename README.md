@@ -10,3 +10,5 @@ MyRecapV3 APK build triggered from GitHub Actions. App entry: `myrecapv3.html`.
 Build latest login bugfix commit 4d253586.
 
 Build trigger: fixed JavaScript syntax error blocking login; operator password 123456.
+
+MyRecapV3 full module wiring update: SKCK, izin keramaian, expense delete, share/PDF, offline storage, login button fix. Build APK latest.

@@ -16,3 +16,5 @@ MyRecapV3 full module wiring update: SKCK, izin keramaian, expense delete, share
 Android compatibility configuration updated: minSdk API 23 (Android 6+), target/compile API 35. Build current APK.
 
 Dashboard reordered and monthly income/expense stats updated. Build latest APK.
+
+UI form updated: photo > recommendation number > auto number > applicant name > save button.

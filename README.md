@@ -48,3 +48,5 @@ Monthly finance UI polished; income and expense totals are separately clickable,
 Finance card adjusted for mobile: taller panel, vertically centered values, and overflow-safe currency amounts.
 
 PDF exports now use bundled offline jsPDF and Android MediaStore to save directly to Download/MyRecapV3. Added PDF exports for shared recap and expense report.
+
+Dashboard display update: Created by Agus Subardi, remove Offline label, align date/time inline.

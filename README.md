@@ -38,3 +38,5 @@ Expense module updated: category/description, item name, amount, receipt/product
 Expense form now has Belanja ATK/Operasional dropdown, requires receipt/item photo, and displays daily rows No | Photo | Category | Item | Price | Delete.
 
 Added compact mobile CSS optimized for narrow 6.19-inch Android portrait layouts, smaller dashboard cards/forms and reduced horizontal overflow; existing feature handlers untouched.
+
+Responsive UI sizing adjusted upward for 6.19-inch phone readability; expense recap table uses fixed compact column widths and no horizontal scroll.

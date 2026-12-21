@@ -22,3 +22,5 @@ UI form updated: photo > recommendation number > auto number > applicant name > 
 Dashboard menu cards compacted for tall 9:16 Android phone screens.
 
 Dashboard cards compact layout updated (108px base / 98px narrow screens); all existing menu onclick actions retained.
+
+Dashboard tiles now use uniform fixed heights for all four menu cards.

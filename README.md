@@ -36,3 +36,5 @@ Monthly income detail redesigned with month picker and separate SKCK left / perm
 Expense module updated: category/description, item name, amount, receipt/product photo, daily numbered table, photo review, delete-by-record ID.
 
 Expense form now has Belanja ATK/Operasional dropdown, requires receipt/item photo, and displays daily rows No | Photo | Category | Item | Price | Delete.
+
+Added compact mobile CSS optimized for narrow 6.19-inch Android portrait layouts, smaller dashboard cards/forms and reduced horizontal overflow; existing feature handlers untouched.

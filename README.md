@@ -24,3 +24,5 @@ Dashboard menu cards compacted for tall 9:16 Android phone screens.
 Dashboard cards compact layout updated (108px base / 98px narrow screens); all existing menu onclick actions retained.
 
 Dashboard tiles now use uniform fixed heights for all four menu cards.
+
+Dashboard now uses uniform 116px cards for all eight stat/menu tiles; responsive 108px compact layout on narrow Android screens.

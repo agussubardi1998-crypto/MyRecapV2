@@ -1,0 +1,8 @@
+{
+  "appId": "id.polsekpadangcermin.rekaprekom",
+  "appName": "Rekap Polsek",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

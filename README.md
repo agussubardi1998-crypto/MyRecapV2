@@ -46,3 +46,5 @@ Dashboard updated: removed separate monthly income and expense summary cards, re
 Monthly finance UI polished; income and expense totals are separately clickable, month selector filters history, income is split SKCK and permit columns, expenses show item/description/date/amount/photo.
 
 Finance card adjusted for mobile: taller panel, vertically centered values, and overflow-safe currency amounts.
+
+PDF exports now use bundled offline jsPDF and Android MediaStore to save directly to Download/MyRecapV3. Added PDF exports for shared recap and expense report.

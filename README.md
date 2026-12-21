@@ -28,3 +28,5 @@ Dashboard tiles now use uniform fixed heights for all four menu cards.
 Dashboard now uses uniform 116px cards for all eight stat/menu tiles; responsive 108px compact layout on narrow Android screens.
 
 Dashboard live clock added; daily SKCK/permit records remain date-separated and archived in local storage across midnight.
+
+Daily recap sheets now use a stable local date key, save records immediately before rendering, and retain previous-day records as archive.

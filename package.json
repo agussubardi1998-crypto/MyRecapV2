@@ -1,8 +1,8 @@
 {
-  "name": "rekap-polsek-demo",
+  "name": "myrecapv3",
   "version": "1.0.0",
   "private": true,
-  "description": "Demo aplikasi rekap rekomendasi Polsek",
+  "description": "MyRecapV3 offline SKCK and crowd permit recap Android app",
   "scripts": {
     "build": "echo 'Web assets ready in www'",
     "cap:sync": "cap sync android"

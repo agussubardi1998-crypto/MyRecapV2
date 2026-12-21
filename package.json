@@ -1,0 +1,17 @@
+{
+  "name": "rekap-polsek-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo aplikasi rekap rekomendasi Polsek",
+  "scripts": {
+    "build": "echo 'Web assets ready in www'",
+    "cap:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/android": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

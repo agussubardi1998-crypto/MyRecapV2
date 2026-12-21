@@ -34,3 +34,5 @@ Daily recap sheets now use a stable local date key, save records immediately bef
 Monthly income detail redesigned with month picker and separate SKCK left / permit right breakdown panels.
 
 Expense module updated: category/description, item name, amount, receipt/product photo, daily numbered table, photo review, delete-by-record ID.
+
+Expense form now has Belanja ATK/Operasional dropdown, requires receipt/item photo, and displays daily rows No | Photo | Category | Item | Price | Delete.

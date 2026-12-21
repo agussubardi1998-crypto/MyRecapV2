@@ -1,6 +1,6 @@
 {
-  "appId": "id.polsekpadangcermin.rekaprekom",
-  "appName": "Rekap Polsek",
+  "appId": "id.agussubardi.myrecapv3",
+  "appName": "MyRecapV3",
   "webDir": "www",
   "server": {
     "androidScheme": "https"

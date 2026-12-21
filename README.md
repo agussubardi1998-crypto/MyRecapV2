@@ -12,3 +12,5 @@ Build latest login bugfix commit 4d253586.
 Build trigger: fixed JavaScript syntax error blocking login; operator password 123456.
 
 MyRecapV3 full module wiring update: SKCK, izin keramaian, expense delete, share/PDF, offline storage, login button fix. Build APK latest.
+
+Android compatibility configuration updated: minSdk API 23 (Android 6+), target/compile API 35. Build current APK.

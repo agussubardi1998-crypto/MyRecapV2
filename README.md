@@ -44,3 +44,5 @@ Responsive UI sizing adjusted upward for 6.19-inch phone readability; expense re
 Dashboard updated: removed separate monthly income and expense summary cards, retained combined Keuangan & Saldo Bulanan panel with income, expense, and net balance figures.
 
 Monthly finance UI polished; income and expense totals are separately clickable, month selector filters history, income is split SKCK and permit columns, expenses show item/description/date/amount/photo.
+
+Finance card adjusted for mobile: taller panel, vertically centered values, and overflow-safe currency amounts.

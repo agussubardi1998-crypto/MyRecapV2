@@ -30,3 +30,5 @@ Dashboard now uses uniform 116px cards for all eight stat/menu tiles; responsive
 Dashboard live clock added; daily SKCK/permit records remain date-separated and archived in local storage across midnight.
 
 Daily recap sheets now use a stable local date key, save records immediately before rendering, and retain previous-day records as archive.
+
+Monthly income detail redesigned with month picker and separate SKCK left / permit right breakdown panels.

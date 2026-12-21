@@ -18,3 +18,5 @@ Android compatibility configuration updated: minSdk API 23 (Android 6+), target/
 Dashboard reordered and monthly income/expense stats updated. Build latest APK.
 
 UI form updated: photo > recommendation number > auto number > applicant name > save button.
+
+Dashboard menu cards compacted for tall 9:16 Android phone screens.

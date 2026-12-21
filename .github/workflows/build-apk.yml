@@ -1,4 +1,5 @@
 name: Build MyRecapV3 APK
+# Trigger build on latest V3 dashboard and module screens commit
 
 on:
   workflow_dispatch:

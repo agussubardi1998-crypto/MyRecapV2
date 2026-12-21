@@ -8,3 +8,5 @@ Source aplikasi My Recap V2 telah ditambahkan. Build APK otomatis menggunakan Gi
 MyRecapV3 APK build triggered from GitHub Actions. App entry: `myrecapv3.html`.
 
 Build latest login bugfix commit 4d253586.
+
+Build trigger: fixed JavaScript syntax error blocking login; operator password 123456.

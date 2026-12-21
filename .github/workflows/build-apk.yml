@@ -41,6 +41,7 @@ jobs:
         run: |
           mkdir -p www
           cp myrecapv3.html www/index.html
+          cp node_modules/jspdf/dist/jspdf.umd.min.js www/jspdf.umd.min.js
 
       - name: Add Android
         run: npx cap add android
@@ -64,6 +65,47 @@ jobs:
               s=re.sub(r'targetSdkVersion\\s+\\d+', 'targetSdkVersion 35', s)
               s=re.sub(r'compileSdkVersion\\s+\\d+', 'compileSdkVersion 35', s)
               app.write_text(s)
+          PY
+      - name: Add Android Downloads bridge
+        run: |
+          mkdir -p android/app/src/main/java/id/agussubardi/myrecapv3
+          cat > android/app/src/main/java/id/agussubardi/myrecapv3/DownloadBridge.java <<'JAVA'
+          package id.agussubardi.myrecapv3;
+          import android.content.ContentValues;
+          import android.content.Context;
+          import android.net.Uri;
+          import android.os.Build;
+          import android.os.Environment;
+          import android.provider.MediaStore;
+          import android.webkit.JavascriptInterface;
+          import android.widget.Toast;
+          import java.io.OutputStream;
+          import java.util.Base64;
+          public class DownloadBridge {
+            private final Context context;
+            public DownloadBridge(Context c){context=c;}
+            @JavascriptInterface public void savePdf(String base64,String filename){
+              try {
+                byte[] bytes;
+                if(Build.VERSION.SDK_INT>=26) bytes=Base64.getDecoder().decode(base64);
+                else bytes=android.util.Base64.decode(base64,android.util.Base64.DEFAULT);
+                ContentValues v=new ContentValues();v.put(MediaStore.Downloads.DISPLAY_NAME,filename);v.put(MediaStore.Downloads.MIME_TYPE,"application/pdf");
+                if(Build.VERSION.SDK_INT>=29)v.put(MediaStore.Downloads.RELATIVE_PATH,Environment.DIRECTORY_DOWNLOADS+"/MyRecapV3");
+                Uri uri=context.getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI,v);
+                if(uri==null)throw new Exception("Gagal membuat file di Download");
+                try(OutputStream o=context.getContentResolver().openOutputStream(uri)){if(o==null)throw new Exception("File tidak dapat ditulis");o.write(bytes);o.flush();}
+                android.os.Handler h=new android.os.Handler(context.getMainLooper());h.post(()->Toast.makeText(context,"PDF tersimpan di Download/MyRecapV3",Toast.LENGTH_LONG).show());
+              }catch(Exception e){android.os.Handler h=new android.os.Handler(context.getMainLooper());h.post(()->Toast.makeText(context,"Gagal menyimpan PDF: "+e.getMessage(),Toast.LENGTH_LONG).show());}
+            }
+          }
+          JAVA
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('android/app/src/main/java/id/agussubardi/myrecapv3/MainActivity.java')
+          s=p.read_text()
+          if 'addJavascriptInterface' not in s:
+              s=s.replace('public class MainActivity extends BridgeActivity {','public class MainActivity extends BridgeActivity {\n    @Override public void onCreate(android.os.Bundle savedInstanceState) {\n        super.onCreate(savedInstanceState);\n        getBridge().getWebView().addJavascriptInterface(new DownloadBridge(this), "AndroidDownloads");\n    }')
+              p.write_text(s)
           PY
       - name: Sync app
         run: npx cap sync android

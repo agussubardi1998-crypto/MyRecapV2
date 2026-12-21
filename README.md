@@ -42,3 +42,5 @@ Added compact mobile CSS optimized for narrow 6.19-inch Android portrait layouts
 Responsive UI sizing adjusted upward for 6.19-inch phone readability; expense recap table uses fixed compact column widths and no horizontal scroll.
 
 Dashboard updated: removed separate monthly income and expense summary cards, retained combined Keuangan & Saldo Bulanan panel with income, expense, and net balance figures.
+
+Monthly finance UI polished; income and expense totals are separately clickable, month selector filters history, income is split SKCK and permit columns, expenses show item/description/date/amount/photo.
